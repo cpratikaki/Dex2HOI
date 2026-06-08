@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+MANIFEST
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Training outputs and checkpoints
+outputs/
+checkpoints/
+wandb/
+*.pt
+
+# Dataset caches
+cache/
+grab_extended_smpldata_cache/
+data/datasets/ 
+humoto_*/
+
+# OS
+.DS_Store
