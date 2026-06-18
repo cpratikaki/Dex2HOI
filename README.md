@@ -2,7 +2,7 @@
 
 # Dex2HOI: Dexterous Bimanual Two-Object Interaction Generation
 
-[![Project](https://img.shields.io/badge/Project-Page-green)](#)
+[![Project](https://img.shields.io/badge/Project-Page-green)](https://cpratikaki.github.io/dex2hoi/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.30444-b31b1b.svg)](https://arxiv.org/pdf/2605.30444)
 [![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](#)
 
